@@ -1,6 +1,6 @@
 # Setup-DevTools
 
-A PowerShell script that installs the minimal requirement for your local dev environment. It checks whether **VS Code** and **Git** are installed, installs anything that's missing via winget (user-scoped, no admin needed), and makes sure your Git identity is configured.
+A PowerShell script that installs the minimal requirements for your local dev environment. It checks whether **VS Code** and **Git** are installed, installs anything that's missing via winget (user-scoped, no admin needed), and makes sure your Git identity is configured.
 
 ## What it does
 
